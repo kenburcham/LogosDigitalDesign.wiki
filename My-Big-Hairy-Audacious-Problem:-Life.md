@@ -2,3 +2,6 @@ There are a lot of problems in this world, one of them being [[life]]. People ar
 
 
 Lol.
+
+
+Also, I am [[#sorrynotsorry]] that you did not laugh at this post or find it amusing. It's part of my BHAP. Lol.
