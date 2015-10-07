@@ -2,9 +2,15 @@
 
 Ducks are marvelous. You can raise them, play with them, kill them, and eat them. There are many different species of ducks. There are ducks that mostly stays on land, ducks that mostly stay on the water, ducks that fly a lot, and ducks that can kill you. 
 [[ducks]]
+
 [[flying ducks]]
+
 [[swimming ducks]]
+
 [[ducks that kill]]
+
 [[ducks on land]]
+
 [[meals with ducks]]
+
 [[Chinese cuisine]]
