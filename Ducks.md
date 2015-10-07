@@ -8,6 +8,8 @@ Ducks are marvelous. You can raise them, play with them, kill them, and eat them
 
 * [[swimming ducks]]
 
+* [[ breathing ducks]] 
+
 * [[ducks that kill]]
 
 * [[ducks on land]]
