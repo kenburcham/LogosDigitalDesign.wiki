@@ -1,0 +1,1 @@
+![](http://charlestongrit.com/sites/default/files/money1.jpg)
