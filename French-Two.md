@@ -2,7 +2,7 @@ In French Two, you will learn (not) valuable skills such as learning how to conj
 
 Here is a video that you will watch in class: https://www.youtube.com/watch?v=l3QDZkhvKpA
 
-|      avoir    | etre          |
+|      avoir    | [[etre]]          |
 | ------------- |:-------------:|
 | j'ai          | je suis
 | tu as         | tu es         |
