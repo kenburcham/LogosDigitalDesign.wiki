@@ -1,0 +1,1 @@
+In French Two, you will learn very valuable skills such as learning how to conjugate verbs in passe compose
