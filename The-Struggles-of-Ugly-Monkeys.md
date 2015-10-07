@@ -1,0 +1,1 @@
+Sheldon is an [ugly monkey](https://slack-files.com/files-tmb/T0AR8233N-F0C11A1B8-aff0c8d32f/ugly_monkey_720.jpg). But Sheldon knows more about the meaning of life than beautiful Gertrude ever will.
