@@ -1,5 +1,5 @@
 What is Web 2.0?
-
+![](http://www.greatwhiteark.com/wp-content/uploads/2007/06//web2.0_mindmap_large.png)
 Here are some of the definitions made by the Digital Design class yesterday:
 
 * the second generation of the world wide web that focuses on the ability for people to collaborate and share information online. some examples include blogs, wikis, social networking sites, and video hosting site
