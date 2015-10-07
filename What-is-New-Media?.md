@@ -10,3 +10,13 @@ Other thoughts?
 
 ## What is the difference between New Media and Web 2.0?
 | Web 2.0 | New Media |
+| --- | --- |
+| More about technology | More about mass media |
+| what else? | ?? |
+
+
+
+
+## Oreilly Meme Map
+
+![](http://www.oreillynet.com/oreilly/tim/news/2005/09/30/graphics/figure1.jpg)
