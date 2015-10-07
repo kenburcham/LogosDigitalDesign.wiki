@@ -25,3 +25,4 @@ _**Need a topic idea?**_
 2. Create a sports or academics page on the [[Logos Information]] page.
 3. Write something about a Cambodian location or tradition or ?
 4. What is your [[Favorite Logos Classes EVER!]]?
+5. Choose a "Web 2.0" tool from the following link. Create a page and write a review about it. http://www.webopedia.com/TERM/W/Web_2_point_0.html
