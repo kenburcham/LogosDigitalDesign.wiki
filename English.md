@@ -1,0 +1,1 @@
+I enjoy learning new things and learning how to write better. 
