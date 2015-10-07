@@ -19,9 +19,9 @@ There are two possible starting places:
 1. Click on one of the already existing pages and EDIT that page. Say something about the topic and then create a new page link to add some more information. Create the new page link simply by typing  the \[\[Add new page\]\] code to add a new page with new information about the topic that you want to add.
 2. Create a whole new topic! Just click the "New Page" button above and start a new topic. Add a couple of new pages to your topic.
 
-Need a topic idea?
+_**Need a topic idea?**_
 
-1. Create a page related to your BHAP
-2. Create a sports or academics page
+1. Create a page related to your [[Big Hairy Audacious Problems]]
+2. Create a sports or academics page on the [[Logos Information]] page.
 3. Write something about a Cambodian location or tradition or ?
-
+4. What is your [[Favorite Logos Classes EVER!]]?
