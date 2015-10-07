@@ -4,6 +4,9 @@ This is the [[Digital Design class]] experimental wiki. A wiki is a website with
 
 ![](http://www.lolcats.com/images/u/07/32/lolcatsdotcomclu5vrpst727hzii.jpg)
 
+* fart count:
+please mark how many times you farted today:
+
 ## Making changes to the wiki
 
 Click the EDIT button above to edit any page that you're on.
