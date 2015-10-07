@@ -1,5 +1,6 @@
 # Digital Design class
 
+* [[Big Hairy Audacious Problems]] aka BHAP (aka You Can Change the World!)
 * [[Video Project]]
 * [[Audio Project]]
 * [[Graphic Design Project]]
