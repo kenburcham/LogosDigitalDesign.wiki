@@ -1,6 +1,6 @@
 # Digital Design - Experimental Wiki!
 
-This is the Digital Design class experimental wiki. A wiki is a website with directly editable pages, usually by anyone! 
+This is the [[Digital Design class]] experimental wiki. A wiki is a website with directly editable pages, usually by anyone! 
 
 ## Making changes to the wiki
 
