@@ -1,1 +1,3 @@
-watssup po hihihihihihuihihihi po stop being mad
+watssup po hihihihihihuihihihi
+
+Hi Luke HEMMING'S future wife :)
