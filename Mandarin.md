@@ -1,0 +1,1 @@
+The language itself is very interesting, and the teacher makes the class fun. 
