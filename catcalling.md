@@ -3,3 +3,6 @@ i think there are three simple things you have to teach boys:
 1. love people
 2. respect people
 3. and most importantly, dont assault
+
+
+hi chris
