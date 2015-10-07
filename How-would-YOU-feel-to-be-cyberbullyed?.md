@@ -1,0 +1,1 @@
+I would feel hurt and I would also feel like the world hates me, even though the person cyberbullying me would probably only be one person. 
