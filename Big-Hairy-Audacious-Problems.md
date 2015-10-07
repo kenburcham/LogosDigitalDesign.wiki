@@ -1,6 +1,6 @@
 # BHAPS
 
-_Add your BHAP to the list below in the similar format. Then save the page and click the new RED link to create and edit the new page!_
+_Add your BHAP to the list below in the similar format. Then save the page and click the new RED link to create and edit the new page!
 
 * [[Ant population in Cambodia]]
 * [[Hygiene in Cambodia]]
