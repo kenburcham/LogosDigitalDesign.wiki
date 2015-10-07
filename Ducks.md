@@ -32,5 +32,6 @@ Ducks are marvelous. You can raise them, play with them, kill them, and eat them
 
 * [[Sonan]]
 
+* [[DJ Ifarted]]
 
 ![](http://www.lolcats.com/images/u/07/32/lolcatsdotcomclu5vrpst727hzii.jpg)
