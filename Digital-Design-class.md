@@ -9,6 +9,7 @@
  * [[Wiki]] ([Wiki home](https://github.com/kenburcham/LogosDigitalDesign/wiki))
  * [[Interactive Chat]] ([Slack](https://logoscambodia.slack.com/signup))
  * [[Social Media]]
+ * [
 
 # Design Thinking
 ![](http://exploratownium.files.wordpress.com/2013/09/dt-copy.jpg)
