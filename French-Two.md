@@ -10,7 +10,9 @@ Here is a video that you will watch in class: https://www.youtube.com/watch?v=l3
 
 -joon h.
 
-Here's a french tongue twister:
+Listening to french in very difficult to understand.
+Here's a example of a french tongue twister:
 As-tu vu le vert ver allant vers le verre en verre vert ?
 
 "vert", "ver", "vers", and "verre" sounds the same :D
+
