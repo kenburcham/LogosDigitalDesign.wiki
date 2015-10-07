@@ -14,5 +14,8 @@ Listening to french in very difficult to understand.
 Here's a example of a french tongue twister:
 As-tu vu le vert ver allant vers le verre en verre vert ?
 
-"vert", "ver", "vers", and "verre" sounds the same :D
+"vert", "ver", "vers", and "verre" sounds the same :dancer: 
+
+
+You will also learn how to sing [Papaoutai](https://www.youtube.com/watch?v=oiKj0Z_Xnjc) in French one if you have a teacher who doesn't like you. Pentatonix did a cover of this song. Their pronunciation is not good. Thank goodness she left. Also, spend the last quarter of French one not speaking French! Learn about the Rwandan Genocide instead! 
 
