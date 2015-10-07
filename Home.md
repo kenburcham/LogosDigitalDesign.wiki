@@ -26,6 +26,8 @@ There are two possible starting places:
 
 _**Need a topic idea?**_
 
+No need to worry. We got you covered. Why not....
+
 1. Create a page related to your [[Big Hairy Audacious Problems]]
 2. Create a sports or academics page on the [[Logos Information]] page.
 3. Write something about a Cambodian location or tradition or ?
