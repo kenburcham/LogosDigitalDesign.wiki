@@ -9,3 +9,4 @@
 Other thoughts?
 
 ## What is the difference between New Media and Web 2.0?
+| Web 2.0 | New Media |
