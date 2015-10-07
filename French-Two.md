@@ -9,3 +9,8 @@ Here is a video that you will watch in class: https://www.youtube.com/watch?v=l3
 | nous avons    | nous sommes   |
 
 -joon h.
+
+Here's a french tongue twister:
+As-tu vu le vert ver allant vers le verre en verre vert ?
+
+"vert", "ver", "vers", and "verre" sounds the same :D
