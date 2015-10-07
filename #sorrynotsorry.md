@@ -1,1 +1,1 @@
-This term means I want to say I'm sorry... But lolno not really. #sorrynotsorry
+This term means I want to say I'm sorry... But [[lol]]no not really. #sorrynotsorry
